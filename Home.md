@@ -4,10 +4,10 @@ This Wiki is designed as a user guide for the end users of the software.
 
 ### Quick Navigation
 
-- About APRSNotify
-- Installation/Setup
-- Obtaining API Keys
-- Configuration Utility Guide
+- [About APRSNotify](https://github.com/n8acl/aprsnotify/wiki/About-APRSNotify)
+- [Installation/Setup](https://github.com/n8acl/aprsnotify/wiki/Installation)
+- [Obtaining API Keys](https://github.com/n8acl/aprsnotify/wiki/Obtaining-API-Keys)
+- [Configuration Utility Guide](https://github.com/n8acl/aprsnotify/wiki/Configuration-Utility-Walkthrough)
 
 ### Supported Social Networks
 - Twitter
