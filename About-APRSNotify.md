@@ -7,11 +7,12 @@
   - Twitter
   - Telegram
   - Mastodon
+  - Discord
 - Send messages sent to tracked callsign from APRS network.
 
 ### Description
 
-This script will pull your most recent APRS packet data from the [APRS.fi API](https://aprs.fi/page/api), will parse the data and send the data to various social media accounts (currently Twitter, Telegram via a Telegram Bot and/or Mastodon). The script will only pull your most recent packet and post it once. 
+This script will pull your most recent APRS packet data from the [APRS.fi API](https://aprs.fi/page/api), will parse the data and send the data to various social media accounts (currently Twitter, Telegram via a Telegram Bot, Mastodon and Discord). The script will only pull your most recent packet and post it once. 
 
 This script can also notify you, via Telegram, if someone/something sends you a message on APRS. This way you can stay on top and see if there are messages being sent to you by another station. This is useful for monitoring a remote station. If something trips, a message could be sent via APRS to someone and then they know that something has happened at the remote site.
 
@@ -25,6 +26,6 @@ This script was born many years ago out of a need to be able to let non-ham radi
 
 An earlier version of this script was written in PHP, but after getting my first Raspberry Pi, I decided I wanted to learn Python so started developing the program in Python and have not looked back. Python is so much fun. 
 
-At one point, it only posted to Twitter and then I added Telegram as a second script. I had both up on github at one point to share with the rest of the Amateur Radio Community, but I finally realised that having everything on one code base made it so much easier to update everything and last year (2020), and so APRSNotify was born.
+At one point, it only posted to Twitter and then I added Telegram as a second script. I had both up on github at one point to share with the rest of the Amateur Radio Community, but I finally realised that having everything on one code base made it so much easier to update everything last year (2020), and so APRSNotify was born.
 
 There is much more in the works for this application, so as always, stay tuned.

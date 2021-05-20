@@ -1,6 +1,6 @@
 # Obtaining your API Keys
 
-Even though this script does alot, there are alot of other webservices that it needs to interact with and that is where these API or Advanced Programmer Interface Keys come in. An API is a service provided to allow users to programatically interact with the fore mentioned webservice.
+Even though this script does alot, there are alot of other webservices and networks that it needs to interact with and that is where these API or Advanced Programmer Interface Keys come in. An API is a service provided to allow users to programatically interact with the fore mentioned webservice.
 
 While gathering your keys, make sure to copy them to a safe place where you can find them. You will need them for the script and some of these services can take a few days to approve your access. So please make sure to work through this and get all the keys you need saved some place before you start. 
 
@@ -8,7 +8,7 @@ This part of the installation process, especially for a new user, takes the long
 
 ##### APRS.fi API Key
 * First and foremost, you will need an [APRS.fi](https://aprs.fi) account. On your account page is the API key you will need. Without this, nothing else will work and there is no point to the script :).
-    - NOTE: There is a limit to this API. You can use 20 callsigns to find the positions/Weather of and 10 to pull messages for. Please also make sure to keep the amount of calls to a minimum. I recommend no more than every 10 minutes. That is 6 calls an hour at max.
+    - NOTE: There is a limit to this API. You can use 20 callsigns to find the positions/Weather of and 10 to pull messages for. Please also make sure to keep the amount of calls to a minimum. I recommend no more often than every 10 minutes. That is 6 calls an hour at max.
 
 ##### OpenWeatherMap API Key
 * Next you will need a key from [OpenWeatherMap](https://openweathermap.org/api) to pull the current weather conditions for the location of the position packet. 
@@ -20,11 +20,11 @@ This part of the installation process, especially for a new user, takes the long
 If you are using Twitter, you are more than welcome to use your main account, however, I would recommend creating a seperate bot account for your APRS bot, like I did with [@n8acl_aprs](https://twitter.com/n8acl_aprs). That way anyone who wants to can follow you there and you don't have to clog up your main Twitter account.
 
 * If you plan on using Twitter:
-    - You will need to create a new app and get a consumer key, consumer secret, access token and access secret for the account you are wanting to post to. You can get those keys from The Twitter development site. Here is a walk through how: [Generate Twitter API Keys](https://www.slickremix.com/docs/how-to-get-api-keys-and-tokens-for-twitter/)
+    - You will need to create a new app and get a consumer key, consumer secret, access token and access secret for the account you are wanting to post to. You can get those keys from the Twitter development site. Here is a walk through how: [Generate Twitter API Keys](https://www.slickremix.com/docs/how-to-get-api-keys-and-tokens-for-twitter/)
 
 ##### Telegram
 
-If using Telegram, note that any bot you have will work. For example, if you have a bot that you already use for your home automations, you could use that bot for this as well. I created a seperate bot from my home automation bot for APRS use, but I could have just as easily used my home automation bot.
+If using Telegram, note that any bot you have will work. For example, if you have a bot that you already use for your home automations, you could use that bot for this as well. I created a seperate bot from my home automation bot for APRS/Ham Radio use, but I could have just as easily used my home automation bot.
 
 * If you plan on using Telegram:
     - You will need to first either create a Telegram bot or use an existing one you own. If this is your first bot, you can use the [steps here](https://core.telegram.org/bots#6-botfather) and talk to @BotFather to create your bot. You will need the bot token for the bot you are using/creating and this can also be obtained from talking to @BotFather.
@@ -40,3 +40,14 @@ If using Telegram, note that any bot you have will work. For example, if you hav
     - Make sure you have the username, password and the instance URL where you have the bot at handy. You will need these for the configuration scripts. The nice thing about the Mastodon API wrapper is it will generate and store the keys programatically for you. All you need is to enter your login information when asked by the script. 
     - The username and password is NEVER stored, just the API keys.
         - NOTE: I would recommend setting up a bot instead of using your main account for this. If something goes horribly wrong and the admin of the instance bans/locks your account, you will be out a Mastodon account till it's unlocked or un banned. If something happens to the bot account, it can be blocked and you will not loose your main account.
+
+
+##### Discord Webhook
+
+* If you plan on using Discord, you either need to have and existing server, or spin a new one up for use of you and your family and friends. These steps assume you already have a server ready to go.
+* The webhook is how Discord will accept data from the script.
+  - Create a new text channel for the bot (I called mine #aprs).
+  - Go to the settings of your server and click on integrations (right click the server icon and go to server settings and then integrations).
+  - In the middle of the screen should be a button that says "Create Webhook". Click that.
+  - Give it a name (I used APRS_Bot for mine) and select the new text channel you just created, or use an existing channel if you like.
+  - Click the "Copy Webhook URL" button at the bottom of the window. Paste this either directly into the field in an_util, or paste this somewhere to not loose it (if you do you can come back later after creation and click the Copy button again).

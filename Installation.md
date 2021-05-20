@@ -5,9 +5,9 @@
 2) Install needed packages, clone Repo and install library dependencies
 3) Configure the script
 
-Remember that all the commands shared here are for Linux. So if you want you can run this on a Linux Server or even a Raspberry Pi, which is how I see most of these run. In fact I have mine running on a Raspberry Pi.
+Remember that all the commands shared here are for Linux. So if you want you can run this on a Linux Server or even a Raspberry Pi, which is how I see most of these run. In fact I have mine running on a Raspberry Pi 4.
 
-If you want to run this on a Windows or Mac machine, you will need to install Python3, installing from a requirements.txt and be familiar with how to schedule a recurring task in those OS's.
+If you want to run this on a Windows or Mac machine, you will need to install Python3, be familiar installing from a requirements.txt and be familiar with how to schedule a recurring task in those OS's.
 
 ## Obtaining API Keys
 
@@ -48,19 +48,19 @@ cd aprsnotify
 python3 an_util.py
 ```
 
-This will start the setup/configuration utility. The utility will walk you through the process of configuring the various needed switches and ask you for your API Keys. All you will need to do is copy and paste the keys in when asked for them.
+This will start the setup/configuration utility. The utility is now a Flask app, which means that once it is running, it will start a web server that you can connect to via a web browser and configure the script that way now. I felt this would be easier then a command line based system. All you will need to do is copy and paste the keys in when asked for them.
 
-If in the future you want to make changes to the stored data, just run the an_util.py script again.
+If in the future you want to make changes to the stored data, just run the an_util.py script again and then connect to the web server the same way.
 
 Details about how that script works are found in the Configuration Utility Walkthrough page on the Wiki.
 
 
 ## Running the Script
-Once you have walked through the setup utility, you can run the script for a test. To run the script once, you can use the command
+You will need to configure the scripts settings in the configuration utility first and once  you have done that, you can run the script for a test. To run the script once, you can use the command
 ```bash
 python3 aprsnotify.py
 ```
-in the directory where you have the script's files. When you run this manually, you will see the latest packet you sent sent to your bot account on Telegram/Twitter/Mastodon. This let's you know that you have everything configured correctly and everything is working fine.
+in the directory where you have the script's files. When you run this manually, you will see the latest packet you sent sent to your bot account on Telegram/Twitter/Mastodon/Discord. This let's you know that you have everything configured correctly and everything is working fine.
 
 Once you have confirmed that the script is running and everything is working, you can now setup to run the script automatically by adding a cronjob on Linux.
 
