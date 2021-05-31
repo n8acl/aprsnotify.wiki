@@ -31,6 +31,7 @@ If using Telegram, note that any bot you have will work. For example, if you hav
     - You will also need your chatid. This can be obtained once your bot is up and running by sending a message to your bot and using the Telegram API by going to this url: [https://api.telegram.org/bot'API-access-token'/getUpdates?offset=0](https://api.telegram.org/bot<API-access-token>/getUpdates?offset=0) replacing 'API-access-token' with your bot access token you obtained in the previous step. You will see some json and you will be able to find your ID there in the From stanza.
     - Note that Influx DB provides some examples of what to look for in the above 2 steps. You can go to their page by [clicking here](https://docs.influxdata.com/kapacitor/v1.5/event_handlers/telegram/).
     - NOTE: Telegram is required for APRS message notification to work.
+* Multiple people can use the same bot keys for a club channel to share the information from each of their respective scripts. This would be the best way for clubs to share APRS data from members who want to participate.
 
 ##### Mastodon
 
@@ -51,3 +52,4 @@ If using Telegram, note that any bot you have will work. For example, if you hav
   - In the middle of the screen should be a button that says "Create Webhook". Click that.
   - Give it a name (I used APRS_Bot for mine) and select the new text channel you just created, or use an existing channel if you like.
   - Click the "Copy Webhook URL" button at the bottom of the window. Paste this either directly into the field in an_util, or paste this somewhere to not loose it (if you do you can come back later after creation and click the Copy button again).
+* Ham Radio Server Owners: You can create an APRS channel and have either multiple webhooks (one for each person... This probably the bet option so that yuou can turn off someone's access if needed) or use the same webhook for everyone.
