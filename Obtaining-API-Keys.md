@@ -1,8 +1,8 @@
 # Obtaining your API Keys
 
-Even though this script does alot, there are alot of other webservices and networks that it needs to interact with and that is where these API or Advanced Programmer Interface Keys come in. An API is a service provided to allow users to programatically interact with the fore mentioned webservice.
+Even though this script does alot, there are alot of other webservices and networks that it needs to interact with and that is where these API, or Advanced Programmer Interface, Keys come in. An API is a service provided to allow users to programatically interact with the fore mentioned webservice.
 
-While gathering your keys, make sure to copy them to a safe place where you can find them. You will need them for the script and some of these services can take a few days to approve your access. So please make sure to work through this and get all the keys you need saved some place before you start. 
+While gathering your keys, make sure to copy them to a safe place where you can find them. You will need them for the script and some of these services can take a few days to approve your access. So please make sure to work through this and get all the keys you need saved some place before you start.
 
 This part of the installation process, especially for a new user, takes the longest and is the most frustrating. If you already have some keys for each of these, you can use those if you choose to, to make things quicker.
 
@@ -42,14 +42,41 @@ If using Telegram, note that any bot you have will work. For example, if you hav
     - The username and password is NEVER stored, just the API keys.
         - NOTE: I would recommend setting up a bot instead of using your main account for this. If something goes horribly wrong and the admin of the instance bans/locks your account, you will be out a Mastodon account till it's unlocked or un banned. If something happens to the bot account, it can be blocked and you will not loose your main account.
 
+##### Discord
 
-##### Discord Webhook
-
-* If you plan on using Discord, you either need to have and existing server, or spin a new one up for use of you and your family and friends. These steps assume you already have a server ready to go.
+* If you plan on using Discord, you either need to have an existing server or spin up a new one up for use of you and your family and friends. These steps assume you already have a server ready to go.
 * The webhook is how Discord will accept data from the script.
   - Create a new text channel for the bot (I called mine #aprs).
   - Go to the settings of your server and click on integrations (right click the server icon and go to server settings and then integrations).
   - In the middle of the screen should be a button that says "Create Webhook". Click that.
-  - Give it a name (I used APRS_Bot for mine) and select the new text channel you just created, or use an existing channel if you like.
+  - Give it a name (I used APRSNotify for mine) and select the new text channel you just created, or use an existing channel if you like.
   - Click the "Copy Webhook URL" button at the bottom of the window. Paste this either directly into the field in an_util, or paste this somewhere to not loose it (if you do you can come back later after creation and click the Copy button again).
-* Ham Radio Server Owners: You can create an APRS channel and have either multiple webhooks (one for each person... This probably the bet option so that yuou can turn off someone's access if needed) or use the same webhook for everyone.
+* Ham Radio Server Owners: You can create an APRS channel and have either multiple webhooks (one for each person... This probably the best option so that yuou can turn off someone's access if needed) or use the same webhook for everyone.
+
+##### Mattermost
+
+* If you plan on using Mattermost, you will either need to have an existing server or spin up a new one for use of you and your familiy and friends. These steps assume you already have a server ready to go.
+* Note: you will need admin access to create the Webhook Integration.
+* There are a few more steps involved in setting up the Mattermost Webhook:
+  - First you will need to create a new channel for the bot to post to (I called mine APRS)
+  - Next, go to the hamburger menu by your name and scroll down to Integrations.
+  - Here you will want to click Incoming Webhooks
+  - Click "Add Incoming Hook" and then fill out the form provided. You will want to select your APRS channel and clock the bot to that channel.
+  - Once you click create, a new webhook is born. The URL will be made up of two parts
+    - The URL is the domain of your Mattermost server. So for example myserver.mattermost.com
+    - The API key is the mix of Letter and numbers after the /hook/ part of the url showing.
+  - You will need to put both of these parts into the configuration utility to be able to send to a Mattermost Webhook.
+
+##### Pushover
+
+* Pushover is a service that sends notifications to your phone, tablet and computer.
+* **It is important to note that, while they have a free trial, it is a paid service. It is $4.99 for every platform you want to use it on after a 30 Day trial, but you only pay that $4.99 once for every platform you are using it on.**
+* This is the only paid service that this app supports.
+* While I am not advocating buying the service, I know that some people use it for other things already and it was an easy add to the program.
+* More information about Pushover can be found [here](https://pushover.net/).
+* To get your API keys for Pushover:
+  * Log into your Pushover account.
+  * Your User Key is the in the upper right hand corner of the screen there. Copy that someplace.
+  * Next, you will need to register for an API key for Pushover to use the application with. Scroll to the bottom where it says "Your Applications" and click "Create and Application/API Token"
+  * Give it a name, agree to the TOS and click create application.
+  * On the next screen it shows you the API Key you will need. Copy that out and now you have the two pieces you need for message notifications to work with Pushover.

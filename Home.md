@@ -10,14 +10,15 @@ This Wiki is designed as a user guide for the end users of the software.
 - [Configuration Utility Guide](https://github.com/n8acl/aprsnotify/wiki/Configuration-Utility-Walkthrough)
 
 ### Supported Social Networks
-- Twitter
-- Telegram
-- Mastodon
-- Discord
+
+| Function | Supported Services|
+|----------|------------------|
+|Position Packet Data<br>Weather Packet Data| Twitter, Telegram, Mastodon, Discord, Mattermost|
+|Message Notification| Telegram, Discord, Pushover|
 
 ### Important Information
 
-As you will see later in the Configuration Guide, in this new version, an_til.py is a Flask Application. Flask is a Web Framework for Python that allows you to create web based applications in Python.
+As you will see later in the Configuration Guide, an_til.py is a Flask Application. Flask is a Web Framework for Python that allows you to create web based applications in Python.
 
 When you run the an_util.py, this will start a small webserver for you to connect to in order to make changes to the configurations of the script. 
 
@@ -31,8 +32,8 @@ You have thusly been warned and it is now your responsibiliy to make sure you ar
 If you have questions, please feel free to reach out to me. You can reach me in one of the following ways:
 
 - Twitter: @n8acl
-- Telegram: @ravendos
+- Discord: Ravendos#7364
 - Mastodon: @n8acl@mastodon.radio
-- E-mail: n8acl@qsl.com
+- E-mail: n8acl@qsl.net
 
 If you reach out to me and have an error, please include what error you are getting and what you were doing. I may also ask you to send me certain files to look at. Otherwise just reach out to me :).
