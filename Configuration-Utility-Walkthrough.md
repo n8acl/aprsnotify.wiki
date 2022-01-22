@@ -10,6 +10,8 @@ python3 an_util.py
 
 You will need to then leave this window open to keep the program running while you are making changes. If you close the window, the script will stop and then you will not be able to connect to the application to make changes.
 
+#### Disclaimer
+
 As stated on the front page of the Wiki, when you run the an_util.py, this will start a small webserver for you to connect to in order to make changes to the configurations of the script.
 
 I would recommend NOT exposing this web server to the outside world. It is an insecure server and only designed to be run behind a secured firewall. I would also recommend NOT leaving it running all the time for the same reason.
@@ -32,7 +34,7 @@ http://10.0.0.1:5001
 
 From there, it works just like a regular website.
 
-If you need to find the IP Address of the machine you are working on, in Linux, you can type the following command:
+If you need to find the IP Address of the machine you are running the utility on, in Linux, you can type the following command:
 
 ```bash
 ifconfig
@@ -45,7 +47,7 @@ To navigate through any of the menus in the program, just click on the selection
 
 When you first connect to the utiltiy from the browser, you are presented with the following screen:
 
-![Screen Shot 2022-01-12 at 20 31 28](https://user-images.githubusercontent.com/40501228/149249659-0a41540c-5717-4f89-8caa-f2c81fef19ce.png)
+![Screen Shot 2022-01-22 at 01 35 20](https://user-images.githubusercontent.com/40501228/150627923-409a9112-8b54-41e2-876d-3bedf1b49313.png)
 
 This is the main menu. From here you can select where to go. Just click on the option you want to configure.
 
@@ -53,7 +55,7 @@ This is the main menu. From here you can select where to go. Just click on the o
 
 After choosing this option, you are presented with the following screen:
 
-![Screen Shot 2022-01-12 at 20 32 15](https://user-images.githubusercontent.com/40501228/149249716-96d456b7-b01a-4890-897e-76fade2b6aa7.png)
+![Screen Shot 2022-01-22 at 01 36 45](https://user-images.githubusercontent.com/40501228/150627959-565722e6-bb18-4397-ab37-3384b94f95a2.png)
 
 
 
@@ -69,7 +71,7 @@ Here you can set the following options:
 
 After choosing this option, you will be presented with the following menu:
 
-![Screen Shot 2022-01-12 at 20 33 04](https://user-images.githubusercontent.com/40501228/149249783-36d1cd20-9eab-446d-9743-248bc28cca54.png)
+![Screen Shot 2022-01-22 at 01 37 26](https://user-images.githubusercontent.com/40501228/150627994-f39248dc-bddb-40be-8df0-7c9253131fd7.png)
 
 Here you can add and delete from each of the lists as needed. To add just select the add option or delete the delete option and then select the list you want to modify and then enter the list of callsigns you want to add, seperated by commas.
 
@@ -79,11 +81,11 @@ Example: "Add to POS Callsign List the following Callsigns: n8acl-9, n8acl-6, n8
 
 After Selecting this option, you will be presented with a menu similar to this one:
 
-![Screen Shot 2022-01-12 at 20 34 52](https://user-images.githubusercontent.com/40501228/149249952-b96f883c-07b2-4019-8095-3c581888d36c.png)
+![Screen Shot 2022-01-22 at 01 38 18](https://user-images.githubusercontent.com/40501228/150628019-97e571ef-d8d8-4ec3-b98e-f5defa18e348.png)
 
 This is a very long screen, but this is where you will configure most all the networks that APRSNotify will send to. All you need to do is enter the information asked for for the services you want to use and click the submit button in the box of that service.
 
-So for example, if you want to modify the keys for Telegram, you would select Yes, paste the tokens into the approiate fields or decide if you want to use Map inclusion and click submit.
+So for example, if you want to modify the keys for Telegram, you would select Yes, paste the tokens into the appropriate fields or decide if you want to use Map inclusion and click submit.
 
 The options for Mastodon are a little bit different. In order to change the tokens for this service, you need to enter the information asked for in the fields and when you click submit, the program will go out and generate the correct keys for you. ONLY DO THIS IS IF YOU ABSOLUTLY NEED NEW KEYS.
 
@@ -91,19 +93,27 @@ The options for Mastodon are a little bit different. In order to change the toke
 
 When you click on this option, you will be presented with a screen similiar to this:
 
-![Screen Shot 2022-01-12 at 20 37 30](https://user-images.githubusercontent.com/40501228/149250219-dfb3f71a-d07e-4cc2-918c-b54b691dc58a.png)
+![Screen Shot 2022-01-22 at 01 39 45](https://user-images.githubusercontent.com/40501228/150628062-0a58a9da-f23e-4933-867a-85aaf66d775b.png)
 
 This is where you set your options and where you would like the message Notification to go to.
 
 Note: The Bot keys for Telegram are the same ones that would be used for packet data, so these are already filled in for you from when you configured those.
 
-I would recommend for Discord, setting a private channel on your server that only you have access to for the APRS message notifications. However, like Telegram, you can use the existing webhook if you like, but the messages will be sent to the public channel.
+I would recommend for Discord, Mattermost and Slack, setting a private channel on your server that only you have access to for the APRS message notifications. However, like Telegram, you can use the existing webhook if you like, but the messages will be sent to the public channel.
 
-### 6: Configure Various API Keys
+### 6: Configure Club Services
+
+When you click on this option, you will be presented with a screen similiar to this:
+
+![Screen Shot 2022-01-22 at 01 41 39](https://user-images.githubusercontent.com/40501228/150628128-7f8c7b52-79bd-4838-aacb-31d84f5a7923.png)
+
+If your club runs one of these servers, and allows it, this would allow for the option for members to be able to send to packet information to a channel on that server. The server admin would need to provide you with keys or webhook url's to be able to paricipate.
+
+### 7: Configure Various API Keys
 
 When you select this option, you will get a screen similiar to the following:
 
-![Screen Shot 2022-01-12 at 20 40 26](https://user-images.githubusercontent.com/40501228/149250496-d972b958-029e-4797-b361-9bcdafe49366.png)
+![Screen Shot 2022-01-22 at 01 44 45](https://user-images.githubusercontent.com/40501228/150628195-8425979f-221d-4722-b686-5c9dbd412653.png)
 
 Here is where you can paste your APRS.Fi API key and your OpenWeatherMap API Key. Click submit under the appropriate category to store the keys.
 

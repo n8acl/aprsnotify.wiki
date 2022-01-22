@@ -1,10 +1,21 @@
-### Features
-- Pull data from [APRS.fi API](https://aprs.fi/page/api)
-- Parse Postion Packet Data
-- Parse Weather Station Packet Data
-- Parse Messages Packet Data
-- Send Packet data to Social Media Networks
-- Send messages sent to tracked callsign from APRS network.
+## Features
+- Pulls most recent packet data from [APRS.fi API](https://aprs.fi/page/api) for the following types of packets:
+  - Position Data
+  - Weather Station Data
+- Reverse Geocode with OpenStreetMaps API.
+- Get Weather Conditions from OpenWeatherMaps API for the location of the position packet
+- Find Maidenhead Grid Square of packet location.
+- Send Status to Social Media Networks (See below for supported Networks)
+- Get notification of an APRS message sent to your station (see below for supported Networks). If someone sends a message via APRS to one of the callsigns being tracked, the script will notify you and share the message with you.
+- Send packet data to a club Server channel. This allows club members to share packet data information with each other.
+
+##### Currently Supported Networks/Functions
+
+| Function | Supported Services|
+|----------|------------------|
+|Position Packet Data<br>Weather Packet Data| Twitter, Telegram, Mastodon, Discord, Mattermost, Slack|
+|Message Notification| Telegram, Discord, Pushover, Mattermost, Slack|
+|Send Packet Data<br>to Club Server| Telegram, Discord, Mattermost, Slack|
 
 ### Description
 

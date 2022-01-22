@@ -8,13 +8,17 @@ This Wiki is designed as a user guide for the end users of the software.
 - [Installation/Setup](https://github.com/n8acl/aprsnotify/wiki/Installation)
 - [Obtaining API Keys](https://github.com/n8acl/aprsnotify/wiki/Obtaining-API-Keys)
 - [Configuration Utility Guide](https://github.com/n8acl/aprsnotify/wiki/Configuration-Utility-Walkthrough)
+- [Configuration for Club Servers (for Server Admins)](https://github.com/n8acl/aprsnotify/wiki/Club-Server-Admin-Guide)
+- [Running the Script](https://github.com/n8acl/aprsnotify/wiki/Running-The-Script)
+- [Change Log (changes prior to 2022)](https://github.com/n8acl/aprsnotify/wiki/Change-Log)
 
 ### Supported Social Networks
 
 | Function | Supported Services|
 |----------|------------------|
-|Position Packet Data<br>Weather Packet Data| Twitter, Telegram, Mastodon, Discord, Mattermost|
-|Message Notification| Telegram, Discord, Pushover|
+|Position Packet Data<br>Weather Packet Data| Twitter, Telegram, Mastodon, Discord, Mattermost, Slack|
+|Message Notification| Telegram, Discord, Pushover, Mattermost, Slack|
+|Send Packet Data<br>to Club Server| Telegram, Discord, Mattermost, Slack|
 
 ### Important Information
 

@@ -6,6 +6,14 @@ While gathering your keys, make sure to copy them to a safe place where you can 
 
 This part of the installation process, especially for a new user, takes the longest and is the most frustrating. If you already have some keys for each of these, you can use those if you choose to, to make things quicker.
 
+Ham Radio Club/Group Server Owners: See the [Configuration for Club Servers (for Server Admins)](https://github.com/n8acl/aprsnotify/wiki/Club-Server-Admin-Guide) Guide on what is needed for API Keys for users.
+
+**NOTE:** If you are just wanting to use this to send to a club server, the only keys you need are:
+- APRS.fi
+- OpenWeatherMap (if you want to include a weather report in the postion status.)
+
+---
+
 ##### APRS.fi API Key
 * First and foremost, you will need an [APRS.fi](https://aprs.fi) account. On your account page is the API key you will need. Without this, nothing else will work and there is no point to the script :).
     - NOTE: There is a limit to this API. You can use 20 callsigns to find the positions/Weather of and 10 to pull messages for. Please also make sure to keep the amount of calls to a minimum. I recommend no more often than every 10 minutes. That is 6 calls an hour at max.
@@ -31,14 +39,13 @@ If using Telegram, note that any bot you have will work. For example, if you hav
     - You will also need your chatid. This can be obtained once your bot is up and running by sending a message to your bot and using the Telegram API by going to this url: [https://api.telegram.org/bot'API-access-token'/getUpdates?offset=0](https://api.telegram.org/bot<API-access-token>/getUpdates?offset=0) replacing 'API-access-token' with your bot access token you obtained in the previous step. You will see some json and you will be able to find your ID there in the From stanza.
     - Note that Influx DB provides some examples of what to look for in the above 2 steps. You can go to their page by [clicking here](https://docs.influxdata.com/kapacitor/v1.5/event_handlers/telegram/).
     - NOTE: Telegram is required for APRS message notification to work.
-* Multiple people can use the same bot keys for a club channel to share the information from each of their respective scripts. This would be the best way for clubs to share APRS data from members who want to participate.
 
 ##### Mastodon
 
 * If you plan on using Mastodon:
     - You will need to create the bot acccount first and get it approved, if the instance you are using requires approval. This must be done first before being able to obtain API keys.
-    - There are many instances out there to use with Mastodon, so you will need to find one that works for you. There is a well known instance that was setup just for bots called [botsin.space](https://botsin.space). This is where I have my APRSNotify bot, but you can choose any you like. 
-    - Make sure you have the username, password and the instance URL where you have the bot at handy. You will need these for the configuration scripts. The nice thing about the Mastodon API wrapper is it will generate and store the keys programatically for you. All you need is to enter your login information when asked by the script. 
+    - There are many instances out there to use with Mastodon, so you will need to find one that works for you. There is a well known instance that was setup just for bots called [botsin.space](https://botsin.space). This is where I have my APRSNotify bot, but you can choose any you like.
+    - Make sure you have the username, password and the instance URL where you have the bot at handy. You will need these for the configuration scripts. The nice thing about the Mastodon API wrapper is it will generate and store the keys programatically for you. All you need is to enter your login information when asked by the script.
     - The username and password is NEVER stored, just the API keys.
         - NOTE: I would recommend setting up a bot instead of using your main account for this. If something goes horribly wrong and the admin of the instance bans/locks your account, you will be out a Mastodon account till it's unlocked or un banned. If something happens to the bot account, it can be blocked and you will not loose your main account.
 
@@ -51,7 +58,6 @@ If using Telegram, note that any bot you have will work. For example, if you hav
   - In the middle of the screen should be a button that says "Create Webhook". Click that.
   - Give it a name (I used APRSNotify for mine) and select the new text channel you just created, or use an existing channel if you like.
   - Click the "Copy Webhook URL" button at the bottom of the window. Paste this either directly into the field in an_util, or paste this somewhere to not loose it (if you do you can come back later after creation and click the Copy button again).
-* Ham Radio Server Owners: You can create an APRS channel and have either multiple webhooks (one for each person... This probably the best option so that yuou can turn off someone's access if needed) or use the same webhook for everyone.
 
 ##### Mattermost
 
@@ -80,3 +86,24 @@ If using Telegram, note that any bot you have will work. For example, if you hav
   * Next, you will need to register for an API key for Pushover to use the application with. Scroll to the bottom where it says "Your Applications" and click "Create and Application/API Token"
   * Give it a name, agree to the TOS and click create application.
   * On the next screen it shows you the API Key you will need. Copy that out and now you have the two pieces you need for message notifications to work with Pushover.
+
+##### Slack
+
+Like Mattermost, Slack uses Webhook URLs to allow incoming data to be posted to a channel.
+
+* If you plan on using Mattermost, you will either need to have an existing server or spin up a new one for use of you and your familiy and friends. These steps assume you already have a server ready to go.
+* Note: you will need admin access to create the Webhook Integration.
+* Create new channel in Slack (I called my aprs)
+* Click on Apps and then search for "incoming Webhook"
+* Click on Add and a browser window will open.
+* It will ask you to choose the server/channel to post to. Then Create the Webhook.
+* Scroll down the next page down to integration settings. 
+  * Double check the channel is correct
+  * Copy the Webhook URL since you will need that later.
+  * Give it a name (I called mine APRSNotify)
+  * You can upload an Icon if you want.
+  * Click Save. This will generate your incoming webhook URL.
+  * Copy the URL to add to your Configuration for APRSNotify.
+  * In Slack, in your channel, it will say Added Integration.
+
+NOTE: There is a warning from Slack that this integation is legacy and may be discontinued. if that happens, APRSNotify will be updated to accomidate this change.

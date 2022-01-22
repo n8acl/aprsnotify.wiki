@@ -4,6 +4,7 @@
 1) Obtain API Keys
 2) Install needed packages, clone Repo and install library dependencies
 3) Configure the script
+4) Run the Script
 
 Remember that all the commands shared here are for Linux. So if you want you can run this on a Linux Server or even a Raspberry Pi, which is how I see most of these run. In fact I have mine running on a Raspberry Pi 3B+.
 
@@ -13,9 +14,9 @@ If you want to run this on a Windows or Mac machine, you will need to be able to
 
 The first step in this process will be obtaining the API keys that you need. Some of the services you choose to use may take a couple of days to approve the access to their API's (Twitter for example), so you will want to start this step before installing the script. That way when you are done installing the script and are ready to configure, you have everything ready to go.
 
-To obtain your API keys, please see the Obtaining API Keys page in the Wiki.
+To obtain your API keys, please see the [Obtaining API Keys](https://github.com/n8acl/aprsnotify/wiki/Obtaining-API-Keys) page in the Wiki.
 
-Once you have your API keys, please return here.
+Once you have your API keys for the services you plan to use, please return here.
 
 ## Installing the Script
 
@@ -52,8 +53,7 @@ This will start the setup/configuration utility. The utility is now a Flask app,
 
 If in the future you want to make changes to the stored data, just run the an_util.py script again and then connect to the web server the same way.
 
-Details about how that script works are found in the Configuration Utility Walkthrough page on the Wiki.
-
+Details about how that script works are found in the [Configuration Utility Guide](https://github.com/n8acl/aprsnotify/wiki/Configuration-Utility-Walkthrough) page on the Wiki.
 
 ## Running the Script
 You will need to configure the scripts settings in the configuration utility first and once you have done that, you can run the script for a test. To run the script once, you can use the command
