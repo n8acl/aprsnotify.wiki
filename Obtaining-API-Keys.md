@@ -67,7 +67,7 @@ If using Telegram, note that any bot you have will work. For example, if you hav
   - First you will need to create a new channel for the bot to post to (I called mine APRS)
   - Next, go to the hamburger menu by your name and scroll down to Integrations.
   - Here you will want to click Incoming Webhooks
-  - Click "Add Incoming Hook" and then fill out the form provided. You will want to select your APRS channel and clock the bot to that channel.
+  - Click "Add Incoming Hook" and then fill out the form provided. You will want to select your APRS channel and lock the bot to that channel.
   - Once you click create, a new webhook is born. The URL will be made up of two parts
     - The URL is the domain of your Mattermost server. So for example myserver.mattermost.com
     - The API key is the mix of Letter and numbers after the /hook/ part of the url showing.
@@ -91,7 +91,7 @@ If using Telegram, note that any bot you have will work. For example, if you hav
 
 Like Mattermost, Slack uses Webhook URLs to allow incoming data to be posted to a channel.
 
-* If you plan on using Mattermost, you will either need to have an existing server or spin up a new one for use of you and your familiy and friends. These steps assume you already have a server ready to go.
+* If you plan on using Slack, you will either need to have an existing server or spin up a new one for use of you and your familiy and friends. These steps assume you already have a server ready to go.
 * Note: you will need admin access to create the Webhook Integration.
 * Create new channel in Slack (I called my aprs)
 * Click on Apps and then search for "incoming Webhook"
